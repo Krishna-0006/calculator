@@ -19,10 +19,10 @@ const RESULTS = [
       { icon: "🌌", label: "Destiny", value: "Boundless" }
     ],
     destinies: [
-      { icon: "🌌", title: "Read Your Soul's Blueprint", text: "Your souls are connected through past lifetimes. Trust the subtle synchronicities you experience together." },
-      { icon: "🤍", title: "Discover Your Aura Synergy", text: "Your combined energies create a protective, healing field of light. You bring out the purest joy in one another." },
-      { icon: "🕊️", title: "The Universe's Secret Message", text: "The stars whisper: Do not hide your true self. Your authenticity is exactly what they find most captivating." },
-      { icon: "💫", title: "Upcoming Magical Alignment", text: "The next lunar phase brings a moment of profound clarity. A beautiful memory is waiting to be created." }
+      { icon: "🌌", title: "Read Your Soul's Blueprint", text: "Your souls are connected through past lifetimes. Trust the subtle synchronicities you experience together.", btn: "Reveal the Blueprint" },
+      { icon: "🤍", title: "Discover Your Aura Synergy", text: "Your combined energies create a protective, healing field of light. You bring out the purest joy in one another.", btn: "Feel the Energy" },
+      { icon: "🕊️", title: "The Universe's Secret Message", text: "The stars whisper: Do not hide your true self. Your authenticity is exactly what they find most captivating.", btn: "Listen Closely" },
+      { icon: "💫", title: "Upcoming Magical Alignment", text: "The next lunar phase brings a moment of profound clarity. A beautiful memory is waiting to be created.", btn: "Embrace the Magic" }
     ]
   },
   {
@@ -37,10 +37,10 @@ const RESULTS = [
       { icon: "🦋", label: "Destiny", value: "Beautiful" }
     ],
     destinies: [
-      { icon: "🌸", title: "Unveil Your Heart's Path", text: "The universe is guiding you toward deeper emotional intimacy. Let your guard down." },
-      { icon: "🦋", title: "Your Shared Energy", text: "Your connection vibrates with warmth and mutual respect. Nurture it with words of affirmation." },
-      { icon: "✨", title: "A Hidden Wish", text: "They secretly hope for a spontaneous adventure with you soon." },
-      { icon: "🌿", title: "Future Growth", text: "A sudden realization about your bond will bring you closer than ever." }
+      { icon: "🌸", title: "Unveil Your Heart's Path", text: "The universe is guiding you toward deeper emotional intimacy. Let your guard down.", btn: "Follow the Path" },
+      { icon: "🦋", title: "Your Shared Energy", text: "Your connection vibrates with warmth and mutual respect. Nurture it with words of affirmation.", btn: "Nurture It" },
+      { icon: "✨", title: "A Hidden Wish", text: "They secretly hope for a spontaneous adventure with you soon.", btn: "Grant the Wish" },
+      { icon: "🌿", title: "Future Growth", text: "A sudden realization about your bond will bring you closer than ever.", btn: "Let It Grow" }
     ]
   },
   {
@@ -55,10 +55,10 @@ const RESULTS = [
       { icon: "💫", label: "Destiny", value: "Promising" }
     ],
     destinies: [
-      { icon: "💫", title: "Starlight Guidance", text: "Patience is your greatest ally. Allow the connection to evolve without forcing it." },
-      { icon: "🌻", title: "Discover Your Spark", text: "You share a bright, playful energy. Focus on having fun and laughing together." },
-      { icon: "🌙", title: "A Midnight Thought", text: "They often wonder what you're thinking during quiet moments." },
-      { icon: "🤍", title: "Next Cosmic Step", text: "A meaningful conversation is on the horizon. Be ready to listen." }
+      { icon: "💫", title: "Starlight Guidance", text: "Patience is your greatest ally. Allow the connection to evolve without forcing it.", btn: "Trust the Stars" },
+      { icon: "🌻", title: "Discover Your Spark", text: "You share a bright, playful energy. Focus on having fun and laughing together.", btn: "Spark Joy" },
+      { icon: "🌙", title: "A Midnight Thought", text: "They often wonder what you're thinking during quiet moments.", btn: "Share a Secret" },
+      { icon: "🤍", title: "Next Cosmic Step", text: "A meaningful conversation is on the horizon. Be ready to listen.", btn: "Take the Step" }
     ]
   },
   {
@@ -73,10 +73,10 @@ const RESULTS = [
       { icon: "🪄", label: "Destiny", value: "Unwritten" }
     ],
     destinies: [
-      { icon: "🍃", title: "Winds of Change", text: "The relationship is in a delicate phase. Trust your intuition over logic." },
-      { icon: "☁️", title: "Uncover The Mystery", text: "There is much you still don't know about each other. Ask curious questions." },
-      { icon: "🪄", title: "A Subtle Shift", text: "A small act of kindness will significantly alter the dynamic between you two." },
-      { icon: "🔮", title: "Looking Ahead", text: "Focus on your own personal growth, and see if they naturally follow your light." }
+      { icon: "🍃", title: "Winds of Change", text: "The relationship is in a delicate phase. Trust your intuition over logic.", btn: "Feel the Wind" },
+      { icon: "☁️", title: "Uncover The Mystery", text: "There is much you still don't know about each other. Ask curious questions.", btn: "Seek the Truth" },
+      { icon: "🪄", title: "A Subtle Shift", text: "A small act of kindness will significantly alter the dynamic between you two.", btn: "Make It Happen" },
+      { icon: "🔮", title: "Looking Ahead", text: "Focus on your own personal growth, and see if they naturally follow your light.", btn: "Focus on You" }
     ]
   },
   {
@@ -91,10 +91,10 @@ const RESULTS = [
       { icon: "☄️", label: "Destiny", value: "Diverging" }
     ],
     destinies: [
-      { icon: "🌌", title: "Embrace the Void", text: "Sometimes the universe separates paths to make room for something better." },
-      { icon: "🌑", title: "Shadow Work", text: "This connection is a mirror for your own unresolved desires. Reflect inward." },
-      { icon: "🪐", title: "Karmic Lesson", text: "What you learn from this mismatch will prepare you for your true soulmate." },
-      { icon: "☄️", title: "A Sudden Realization", text: "Clarity will strike when you least expect it. Trust the feeling of release." }
+      { icon: "🌌", title: "Embrace the Void", text: "Sometimes the universe separates paths to make room for something better.", btn: "Accept It" },
+      { icon: "🌑", title: "Shadow Work", text: "This connection is a mirror for your own unresolved desires. Reflect inward.", btn: "Reflect Inward" },
+      { icon: "🪐", title: "Karmic Lesson", text: "What you learn from this mismatch will prepare you for your true soulmate.", btn: "Learn the Lesson" },
+      { icon: "☄️", title: "A Sudden Realization", text: "Clarity will strike when you least expect it. Trust the feeling of release.", btn: "Let Go" }
     ]
   }
 ];
@@ -308,7 +308,7 @@ function calculateLove() {
   const score = getLoveScore(yourName, crushName);
 
   // Background logging to Google Sheets
-  const formData = new FormData();
+  const formData = new URLSearchParams();
   formData.append('yourName', yourName);
   formData.append('crushName', crushName);
   formData.append('score', score);
@@ -361,7 +361,7 @@ function calculateLove() {
     const destinyEl = document.getElementById('destinyGrid');
     if (destinyEl) {
       destinyEl.innerHTML = result.destinies.map(d => `
-        <div class="ns-card" onclick="alert('${d.text.replace(/'/g, "\\'")}')">
+        <div class="ns-card" onclick="showPopup('${d.title.replace(/'/g, "\\'")}', '${d.text.replace(/'/g, "\\'")}', '${d.icon}', '${d.btn || "Amazing!"}')">
           <div class="ns-icon">${d.icon}</div>
           <div class="ns-text">${d.title}</div>
         </div>
@@ -440,10 +440,10 @@ function shareWhatsApp() {
   const score = document.getElementById('percentDisplay')?.textContent || '100%';
   
   const messages = [
-    `Bro 💀 I just tested my cosmic love score with ${crushName} and we got ${score}! The universe literally exposed us 😭🔮\n\nCheck yours before your crush finds out! 👉 https://krishna-love-calculator.com`,
-    `I'm officially suing the stars! 🛑 My love compatibility with ${crushName} is ${score}... I can't even right now 🤣💔\n\nSee who the universe actually wants YOU to date: https://krishna-love-calculator.com`,
-    `Hold up... ${score} with ${crushName}?! 😱 Either this thing is dangerously accurate or the cosmos is playing games with me! ✨\n\nSpill your own tea here 👀👇\nhttps://krishna-love-calculator.com`,
-    `The FBI couldn't get this information out of me, but this site just exposed that ${crushName} and I are a ${score} match! 🕵️‍♀️💀\n\nFind your cosmic twin (or enemy): https://krishna-love-calculator.com`
+    `Bro 💀 I just tested my cosmic love score with ${crushName} and we got ${score}! The universe literally exposed us 😭🔮\n\nCheck yours before your crush finds out! 👉 https://krishna-0006.github.io/calculator/`,
+    `I'm officially suing the stars! 🛑 My love compatibility with ${crushName} is ${score}... I can't even right now 🤣💔\n\nSee who the universe actually wants YOU to date: https://krishna-0006.github.io/calculator/`,
+    `Hold up... ${score} with ${crushName}?! 😱 Either this thing is dangerously accurate or the cosmos is playing games with me! ✨\n\nSpill your own tea here 👀👇\nhttps://krishna-0006.github.io/calculator/`,
+    `The FBI couldn't get this information out of me, but this site just exposed that ${crushName} and I are a ${score} match! 🕵️‍♀️💀\n\nFind your cosmic twin (or enemy): https://krishna-0006.github.io/calculator/`
   ];
   
   const randomMessage = messages[Math.floor(Math.random() * messages.length)];
@@ -465,3 +465,28 @@ document.addEventListener('DOMContentLoaded', () => {
   const inputs = document.querySelectorAll('.name-input');
   inputs.forEach(input => input.addEventListener('keydown', handleKeydown));
 });
+
+/* ===== CUSTOM POPUP ===== */
+function showPopup(title, text, icon, btnText) {
+  const modal = document.getElementById('customModal');
+  const mTitle = document.getElementById('cmTitle');
+  const mText = document.getElementById('cmText');
+  const mIcon = document.getElementById('cmIcon');
+  const mBtn = document.getElementById('cmBtn');
+
+  if (mTitle) mTitle.textContent = title;
+  if (mText) mText.textContent = text;
+  if (mIcon) mIcon.textContent = icon;
+  if (mBtn) mBtn.textContent = btnText || "Amazing!";
+
+  if (modal) {
+    modal.classList.add('show');
+  }
+}
+
+function closePopup() {
+  const modal = document.getElementById('customModal');
+  if (modal) {
+    modal.classList.remove('show');
+  }
+}
