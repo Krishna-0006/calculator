@@ -385,12 +385,10 @@ function calculateLove() {
     // Confetti for high scores
     if (score >= 70) launchConfetti();
 
-    // Scroll to result
-    if (resultBox) {
-      setTimeout(() => {
-        resultBox.scrollIntoView({ behavior: 'smooth', block: 'center' });
-      }, 200);
-    }
+    // Scroll to top to show the header and result
+    setTimeout(() => {
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }, 200);
 
   }, 2200);
 }
@@ -421,8 +419,7 @@ function tryAgain() {
   if (meter) meter.style.width = '0%';
 
   // Scroll up & focus
-  const calcCard = document.getElementById('calcCard');
-  if (calcCard) calcCard.scrollIntoView({ behavior: 'smooth', block: 'center' });
+  window.scrollTo({ top: 0, behavior: 'smooth' });
   setTimeout(() => { if (yourName) yourName.focus(); }, 600);
 }
 

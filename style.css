@@ -259,6 +259,7 @@ body {
   margin-bottom: 36px;
   animation: fadeInUp 1s ease 0.4s both;
   overflow: hidden;
+  scroll-margin-top: 20px;
 }
 
 .card-glow {
@@ -693,6 +694,22 @@ body {
 ::-webkit-scrollbar-thumb:hover { background: rgba(255,100,150,0.7); }
 
 /* ---------- RESPONSIVE ---------- */
+@media (max-width: 768px) {
+  .app-wrapper {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    min-height: 100dvh;
+    padding-top: 40px;
+    padding-bottom: 40px;
+  }
+  .app-wrapper::before,
+  .app-wrapper::after {
+    content: "";
+    flex: 1;
+  }
+}
+
 /* ---------- VIRAL SHARE SECTION (MINIMAL) ---------- */
 .share-section-minimal {
   display: inline-flex;
