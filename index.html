@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cosmic Love Calculator 🔮 | By Krishna Singh</title>
+
+  <!-- Open Graph / WhatsApp / Instagram Meta Tags -->
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://krishna-love-calculator.com/" />
+  <meta property="og:title" content="🚨 OMG My Cosmic Love Score Got Leaked! 😭🔮" />
+  <meta property="og:description" content="Bro the universe literally exposed me. 💀 Check your own 100% accurate love compatibility before your crush finds out!" />
+  <meta property="og:image" content="https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80" />
+
+  <!-- Twitter Meta Tags -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="🚨 OMG My Cosmic Love Score Got Leaked! 😭🔮" />
+  <meta name="twitter:description" content="Bro the universe literally exposed me. 💀 Check your own 100% accurate love compatibility before your crush finds out!" />
+  <meta name="twitter:image" content="https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80" />
+
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;600;700&family=Nunito:wght@300;400;600;700;800&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- Floating background elements -->
+  <div class="bg-layer" id="bgLayer"></div>
+  <div class="stars-layer" id="starsLayer"></div>
+  <div class="petals-layer" id="petalsLayer"></div>
+
+  <!-- Main App -->
+  <div class="app-wrapper">
+
+    <!-- HEADER / INTRO SECTION -->
+    <header class="site-header">
+      <h1 class="main-title">Love Calculator</h1>
+      <p class="tagline">
+        Discover your cosmic love connection.
+      </p>
+    </header>
+
+    <!-- CALCULATOR CARD -->
+    <div class="calc-card" id="calcCard">
+      <div class="card-glow"></div>
+
+      <div class="input-section" id="inputSection">
+        <div class="form-group">
+          <label class="input-label" for="yourName">
+            <span class="label-icon">👩</span> Your Name
+          </label>
+          <input
+            class="name-input"
+            id="yourName"
+            type="text"
+            placeholder="Enter your name..."
+            maxlength="30"
+            autocomplete="off"
+          />
+        </div>
+
+        <div class="vs-separator">
+          <div class="vs-line"></div>
+          <div class="vs-heart">💗</div>
+          <div class="vs-line"></div>
+        </div>
+
+        <div class="form-group">
+          <label class="input-label" for="crushName">
+            <span class="label-icon">💑</span> Your Crush / Boyfriend's Name
+          </label>
+          <input
+            class="name-input"
+            id="crushName"
+            type="text"
+            placeholder="Enter his name to reveal your fate 💕"
+            maxlength="30"
+            autocomplete="off"
+          />
+        </div>
+
+        <button class="calculate-btn" id="calculateBtn" onclick="calculateLove()">
+          <span class="btn-icon">💫</span>
+          <span class="btn-text">Reveal Our Love Percentage</span>
+        </button>
+
+        <div class="loading-hearts" id="loadingHearts">
+          <span class="lh">💗</span>
+          <span class="lh">💓</span>
+          <span class="lh">💕</span>
+          <span class="loading-label">Reading the stars for you...</span>
+        </div>
+
+      </div>
+
+      <!-- RESULT SECTION (hidden until calculated) -->
+      <div class="result-box" id="resultBox">
+        <div class="result-names" id="resultNames"></div>
+        <div class="result-mood" id="resultMood"></div>
+
+        <!-- Percentage Ring -->
+        <div class="ring-wrapper">
+          <div class="ring-container">
+            <svg class="ring-svg" viewBox="0 0 130 130">
+              <circle class="ring-track" cx="65" cy="65" r="55"/>
+              <circle class="ring-progress" id="ringProgress" cx="65" cy="65" r="55"
+                stroke-dasharray="345.4"
+                stroke-dashoffset="345.4"/>
+            </svg>
+            <div class="ring-label">
+              <span class="ring-percent" id="percentDisplay">0%</span>
+              <span class="ring-sublabel">love match</span>
+            </div>
+          </div>
+          <div class="ring-sparks" id="ringSparks"></div>
+        </div>
+
+        <h2 class="result-title" id="resultTitle"></h2>
+        <p class="result-message" id="resultMessage"></p>
+
+        <!-- Zodiac Mini Cards -->
+        <div class="zodiac-row" id="zodiacRow"></div>
+
+
+        <!-- Love Meter Bar -->
+        <div class="love-meter">
+          <div class="meter-label">Love Intensity</div>
+          <div class="meter-track">
+            <div class="meter-fill" id="meterFill"></div>
+          </div>
+          <div class="meter-icons">
+            <span>💔</span><span>💛</span><span>💕</span><span>💖</span><span>💍</span>
+          </div>
+        </div>
+
+        <!-- Next Steps (4 Options) -->
+        <div class="next-steps-container">
+          <h3 class="ns-title">🔮 Unveil Your Cosmic Destiny</h3>
+          <div class="ns-grid" id="destinyGrid">
+            <!-- Dynamically populated by JS based on love % -->
+          </div>
+        </div>
+
+        <button class="try-again-btn" onclick="tryAgain()">
+          💫 Try Another Name
+        </button>
+
+        <!-- Viral Share Section (Compact & Optional) -->
+        <div class="share-section-minimal">
+          <span class="share-text-mini">Share:</span>
+          <button class="share-btn-mini whatsapp" onclick="shareWhatsApp()">
+            <span class="s-icon">📱</span> WhatsApp
+          </button>
+        </div>
+
+        <!-- SMALL UNIQUE CREDIT BLOCK -->
+        <div class="mini-credit">
+          <span class="mc-text">Crafted by <strong>Krishna Singh</strong> ✨</span>
+          <div class="mc-socials">
+            <a href="https://www.instagram.com/krishna_singh.0006" target="_blank" aria-label="Instagram">
+              <svg viewBox="0 0 24 24" width="14" height="14" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
+            </a>
+            <a href="https://www.facebook.com/SinghKrishna0006" target="_blank" aria-label="Facebook">
+              <svg viewBox="0 0 24 24" width="14" height="14" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path></svg>
+            </a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+  </div><!-- end .app-wrapper -->
+
+  <!-- Confetti container -->
+  <div id="confettiContainer" class="confetti-container"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
