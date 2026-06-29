@@ -285,12 +285,23 @@ function calculateLove() {
   const crushName = (document.getElementById('crushName')?.value || '').trim();
 
   // Validate
+  const nameRegex = /^[A-Za-z\s]+$/;
+
   if (!yourName) {
     showError('yourName', 'Please enter your name! 💕');
     return;
   }
+  if (!nameRegex.test(yourName)) {
+    showError('yourName', 'Please enter name only! 🔤');
+    return;
+  }
+
   if (!crushName) {
-    showError('crushName', 'You must enter his name! 🌹');
+    showError('crushName', 'You must enter his/her name! 🌹');
+    return;
+  }
+  if (!nameRegex.test(crushName)) {
+    showError('crushName', 'Please enter name only! 🔤');
     return;
   }
 
